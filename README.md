@@ -1,1 +1,3 @@
-# tds-2026-sep-ga6-q2-1797548257
+# TDS 2026 Sep GA6 - Q2: The chart without a CSV
+
+Automated script to fetch chart values and submit the JSON report to GitHub.
