@@ -1,0 +1,9 @@
+import requests
+from bs4 import BeautifulSoup
+import json
+
+# 1. Fetch the closed chart page
+url = 'https://ds.study.iitm.ac.in/courses/tds-2026-sep/ga6/chart'
+# (Assuming cookie session or appropriate scraper setup to fetch chart data)
+# Extract assignment id and values from the chart JSON/HTML content
+# values = {"D01": 123, ...}
